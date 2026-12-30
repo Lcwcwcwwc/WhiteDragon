@@ -1,8 +1,10 @@
-# 白龙娘 · WhiteDragon
+# 白龙娘 · 星辰版
+
+WhiteDragon Stellar Edition　·　作者 [LC](https://github.com/Lcwcwcwwc)
 
 一只住在 Windows 桌面上的小白龙。把她拖到屏幕右边，她会靠墙坐下。连上 Codex 或 DeepSeek Harness 后，她会在任务进行时埋头工作，需要你确认时挥手，任务完成时悄悄庆祝。
 
-**[下载 Windows x64 版 · v1.0.7（6.37 MiB）](https://github.com/Lcwcwcwwc/WhiteDragon/releases/download/v1.0.7/WhiteDragon-v1.0.7-win-x64.zip)**　·　[版本说明与校验值](https://github.com/Lcwcwcwwc/WhiteDragon/releases/tag/v1.0.7)　·　[反馈问题](https://github.com/Lcwcwcwwc/WhiteDragon/issues)
+**[下载星辰版 v1.0.7 · Windows x64（6.37 MiB）](https://github.com/Lcwcwcwwc/WhiteDragon/releases/download/v1.0.7/WhiteDragon-Stellar-v1.0.7-win-x64.zip)**　·　[版本说明与校验值](https://github.com/Lcwcwcwwc/WhiteDragon/releases/tag/v1.0.7)　·　[反馈问题](https://github.com/Lcwcwcwwc/WhiteDragon/issues)
 
 **[隐私说明](#隐私说明)**　任务提醒在本机处理，白龙娘不会把跟随的对话记录上传给开发者。你主动发送的文字会交给当前选中的聊天服务。只想互动，可以右键选择「联动来源」→「纯桌宠」。
 
@@ -10,7 +12,7 @@
 
 ## 第一次见面
 
-1. 下载 `WhiteDragon-v1.0.7-win-x64.zip`，完整解压到独立文件夹。请保留 `WhiteDragon.exe` 旁的 `WebView2` 和 `dsh-bridge` 文件夹。
+1. 下载 `WhiteDragon-Stellar-v1.0.7-win-x64.zip`，完整解压到独立文件夹。请保留 `WhiteDragon.exe` 旁的 `WebView2` 和 `dsh-bridge` 文件夹。
 2. 双击 `WhiteDragon.exe`。她会出现在桌面右下角。**只想养桌宠，无需注册账号。**
 3. 右键点她，试试「当前形态」里的七种外观，或在「桌宠大小」里选择 50%、75%、100%、125%。右键菜单也可以退出。
 
