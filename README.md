@@ -1,6 +1,6 @@
 # 白龙娘 · 星辰版
 
-WhiteDragon Stellar Edition　·　作者 [LC](https://github.com/Lcwcwcwwc)
+WhiteDragon Stellar Edition　·　作者 [月影like](https://github.com/Lcwcwcwwc)
 
 一只住在 Windows 桌面上的小白龙。把她拖到屏幕右边，她会靠墙坐下。连上 Codex 或 DeepSeek Harness 后，她会在任务进行时埋头工作，需要你确认时挥手，任务完成时悄悄庆祝。
 
